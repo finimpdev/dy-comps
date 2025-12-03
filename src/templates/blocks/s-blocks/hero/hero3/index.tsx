@@ -7,12 +7,11 @@ export default function Hero3() {
     <section className="py-24 md:py-32">
       <div className="container grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         {/* Left Section */}
-        <div className="flex flex-col items-center text-center lg:max-w-2xl lg:items-start lg:text-left">
-          <h1 className="my-6 text-pretty text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-            Craft Your Vision with{" "}
-            <span className="text-primary">Versatile Blocks</span>
+        <div className="flex flex-col items-center lg:max-w-2xl lg:items-start">
+          <h1 className="my-6 tracking-tight">
+            Craft Your Vision with <span>Versatile Blocks</span>
           </h1>
-          <p className="mb-8 max-w-xl text-lg text-muted-foreground md:text-xl">
+          <p className="mb-8 max-w-xl">
             Unleash your creativity with our library of pre-designed,
             customizable blocks. Stop wrestling with code and start bringing
             your ideas to life.
@@ -23,15 +22,10 @@ export default function Hero3() {
             <div className="flex flex-col gap-2">
               <div className="flex items-center gap-1">
                 {Array.from({ length: 5 }).map((_, i) => (
-                  <Star
-                    key={i}
-                    className="size-6 fill-yellow-400 text-yellow-400"
-                  />
+                  <Star key={i} className="size-6" />
                 ))}
               </div>
-              <p className="text-left text-sm font-medium text-muted-foreground">
-                by 600+ creators
-              </p>
+              <p className="text-left">by 600+ creators</p>
             </div>
           </div>
 

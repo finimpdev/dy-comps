@@ -17,11 +17,10 @@ export default function Hero6() {
                 height={100}
                 className="mx-auto mb-6 aspect-square object-cover dark:invert"
               />
-              <h1 className="mb-4 text-pretty text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-                Empower Your Ideas with{" "}
-                <span className="text-primary">Themeable Components</span>
+              <h1 className="mb-4 tracking-tight">
+                Empower Your Ideas with <span>Themeable Components</span>
               </h1>
-              <p className="text-lg text-muted-foreground md:text-xl">
+              <p>
                 Transform your vision into reality with innovative, themeable
                 components designed for speed and style. Let’s redefine what’s
                 possible, together.

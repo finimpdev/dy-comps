@@ -11,13 +11,9 @@ export default function ResponsiveHero() {
       <div className="container relative">
         <div className="flex flex-col items-start gap-8 text-left lg:flex-row">
           <div className="flex-1">
-            <Badge variant="outline" className="text-foreground">
-              Innovative Coding
-            </Badge>
-            <h1 className="my-6 text-pretty text-3xl font-bold md:text-4xl lg:text-6xl">
-              Unleash Your Coding Potential
-            </h1>
-            <p className="mb-8 max-w-3xl text-muted-foreground md:text-lg lg:text-xl">
+            <Badge variant="outline">Innovative Coding</Badge>
+            <h1 className="my-6">Unleash Your Coding Potential</h1>
+            <p className="mb-8 max-w-3xl">
               Dive into a world where creativity meets technology. Transform
               your ideas into groundbreaking solutions that redefine the digital
               landscape. It&apos;s time to code the future you envision.
@@ -37,12 +33,10 @@ export default function ResponsiveHero() {
             <div className="relative">
               <div className="mx-auto h-auto w-full max-w-md rounded-lg border border-primary/20 bg-background/95 p-6 shadow-lg backdrop-blur-sm">
                 <div className="mb-2 flex items-center justify-between">
-                  <span className="text-xs font-semibold text-primary">
-                    Innovative Algorithm
-                  </span>
-                  <Code className="size-4 text-primary" />
+                  <span>Innovative Algorithm</span>
+                  <Code className="size-4" />
                 </div>
-                <pre className="overflow-x-auto whitespace-pre-wrap break-words font-mono text-xs leading-normal">
+                <pre>
                   <code>
                     {`function innovateCode(concepts) {
   return concepts

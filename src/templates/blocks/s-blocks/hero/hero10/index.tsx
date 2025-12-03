@@ -101,31 +101,27 @@ export default function Hero10() {
           </svg>
 
           <div className="z-10 mx-auto flex max-w-5xl flex-col items-center gap-6 text-center">
-            <Badge variant="outline" className="text-foreground">
+            <Badge variant="outline">
               AI-Powered Insights
               <ArrowDownRight className="ml-2 size-4" />
             </Badge>
             <div>
-              <h1 className="mb-6 text-pretty text-4xl font-bold lg:text-7xl">
-                Unlock the Future with{" "}
-                <span className="text-primary">Intelligent AI Solutions</span>
+              <h1 className="mb-6">
+                Unlock the Future with <span>Intelligent AI Solutions</span>
               </h1>
-              <p className="text-muted-foreground lg:text-xl">
+              <p>
                 Transforming data into actionable insights. Streamline your
                 workflow and enhance productivity with cutting-edge AI tools.
               </p>
             </div>
-            <div className="mt-4 flex items-center justify-center gap-2 rounded-lg border-2 border-primary bg-accent p-6 text-sm text-muted-foreground">
+            <div className="mt-4 flex items-center justify-center gap-2 rounded-lg border-2 border-primary bg-accent p-6">
               <Cpu className="size-5 animate-pulse" />
               <p>
-                Press <strong className="text-primary">ALT+F4</strong> to start
-                your AI-powered journey
+                Press <strong>ALT+F4</strong> to start your AI-powered journey
               </p>
             </div>
             <div className="flex flex-col items-center gap-4">
-              <p className="text-center text-muted-foreground lg:text-left">
-                Empowering the next generation of digital innovations
-              </p>
+              <p>Empowering the next generation of digital innovations</p>
               <div className="flex flex-wrap items-center justify-center gap-8">
                 {logos.map((logo, index) => (
                   <Image
