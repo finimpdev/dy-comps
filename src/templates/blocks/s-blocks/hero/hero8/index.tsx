@@ -16,17 +16,14 @@ export default function Hero8() {
                 height={100}
                 className="mx-auto mb-6 aspect-square object-cover dark:invert"
               />
-              <h1 className="mb-10 text-balance text-5xl font-bold tracking-tight lg:text-8xl">
-                Craft your next{" "}
-                <span className="text-primary">AI innovation</span> using Blocks
+              <h1 className="mb-10 tracking-tight">
+                Craft your next <span>AI innovation</span> using Blocks
               </h1>
-              <p className="mx-auto max-w-screen-md text-muted-foreground lg:text-2xl">
+              <p className="mx-auto max-w-screen-md">
                 In the landscape of 2024, integrating AI into your startup is
                 more than a trend—it&apos;s a necessity. Leverage the power of
                 AI to{" "}
-                <span className="font-semibold text-primary">
-                  amplify your impact and skyrocket your growth!
-                </span>
+                <span>amplify your impact and skyrocket your growth!</span>
               </p>
               <div className="mt-16 flex w-full flex-col justify-center gap-4 sm:flex-row">
                 <Button size="lg" className="group">

@@ -15,12 +15,11 @@ export default function Hero4() {
             className="max-h-[600px] w-full rounded-md object-cover lg:max-h-[800px]"
           />
         </div>
-        <div className="flex flex-col items-center text-center lg:max-w-3xl lg:items-start lg:text-left">
-          <h1 className="my-6 text-pretty text-4xl font-bold lg:text-6xl xl:text-7xl">
-            <span className="text-primary">Themeable Tailwinds Blocks</span>{" "}
-            with ShadcnUI Design System
+        <div className="flex flex-col items-center lg:max-w-3xl lg:items-start">
+          <h1 className="my-6">
+            <span>Themeable Tailwinds Blocks</span> with ShadcnUI Design System
           </h1>
-          <p className="mb-8 max-w-xl text-muted-foreground lg:text-xl">
+          <p className="mb-8 max-w-xl">
             With these themeable blocks, you can make your site look amazing
             without breaking a sweat. Go ahead, copy-paste your way to glory—no
             one has to know it wasn&apos;t all your idea.

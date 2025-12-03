@@ -8,14 +8,11 @@ export default function Hero5() {
     <section className="container overflow-hidden py-32">
       <div className="">
         <div className="flex flex-col items-center justify-between gap-20 lg:flex-row">
-          <div className="flex flex-col items-center gap-6 text-center lg:items-start lg:text-left">
-            <h1 className="text-pretty text-4xl font-bold lg:max-w-md lg:text-7xl">
-              Bold Features demand{" "}
-              <span className="text-primary">attention.</span>
+          <div className="flex flex-col items-center gap-6 lg:items-start">
+            <h1 className="lg:max-w-md">
+              Bold Features demand <span>attention.</span>
             </h1>
-            <p className="max-w-xl text-xl font-medium text-muted-foreground lg:text-2xl">
-              Shouting is sure to get you noticed.
-            </p>
+            <p className="max-w-xl">Shouting is sure to get you noticed.</p>
             <div className="flex w-full flex-col justify-center gap-4 sm:flex-row lg:justify-start">
               <Button asChild size="lg" className="w-full sm:w-auto">
                 <Link href="/download">

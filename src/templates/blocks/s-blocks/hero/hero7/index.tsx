@@ -11,16 +11,11 @@ const Hero7 = () => {
             <FaRobot className="size-12 md:size-16" />
           </div>
 
-          <h1 className="text-2xl font-extrabold sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
-            AI-Powered Components for Seamless Development
-          </h1>
-          <p className="text-balance text-sm text-muted-foreground sm:text-base md:text-lg lg:text-xl">
+          <h1>AI-Powered Components for Seamless Development</h1>
+          <p>
             Explore a collection of components crafted with{" "}
-            <span className="font-semibold text-primary">
-              shadcn, Tailwind, and React
-            </span>
-            , ready to plug into your AI projects and streamline your
-            development workflow.
+            <span>shadcn, Tailwind, and React</span>, ready to plug into your AI
+            projects and streamline your development workflow.
           </p>
         </div>
         <div className="mx-auto mt-6 flex w-full flex-col items-center justify-center gap-4 sm:flex-row md:mt-10">
